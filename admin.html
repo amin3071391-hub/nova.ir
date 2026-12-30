@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>پنل مدیریت | نُوا</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
+<body class="admin-body">
+  <div class="admin-shell">
+    <aside class="admin-sidebar"><a class="brand" href="index.html"><span class="brand-mark">ن</span><span>نُوا<span class="brand-dot">.</span></span></a><div class="admin-label">مدیریت وب‌سایت</div><button class="side-link active" data-tab="overview">▦ <span>نمای کلی</span></button><button class="side-link" data-tab="leads">✉ <span>درخواست‌ها</span><b id="leadCount" class="count-badge">۰</b></button><button class="side-link" data-tab="content">✎ <span>ویرایش محتوا</span></button><a class="side-link" href="index.html">↗ <span>مشاهده سایت</span></a><div class="sidebar-bottom"><div class="admin-avatar">م</div><div><b>مدیر سایت</b><small>حساب نمایشی</small></div></div></aside>
+    <main class="admin-main">
+      <header class="admin-top"><div><span class="eyebrow">داشبورد</span><h1 id="pageTitle">نمای کلی</h1></div><a class="btn btn-dark btn-small" href="index.html">مشاهده سایت ↗</a></header>
+      <section class="admin-panel active" id="panel-overview">
+        <div class="welcome-banner"><div><span>خوش آمدید 👋</span><h2>روز خوبی برای رشد کسب‌وکار است.</h2><p>از این بخش می‌توانید درخواست‌ها و محتوای سایت را مدیریت کنید.</p></div><div class="welcome-symbol">✳</div></div>
+        <div class="admin-stats"><article><span>کل درخواست‌ها</span><strong id="totalLeads">۰</strong><small>ثبت‌شده در این مرورگر</small></article><article><span>درخواست‌های جدید</span><strong id="newLeads">۰</strong><small>نیازمند پیگیری</small></article><article><span>وضعیت سایت</span><strong class="status-online">فعال</strong><small>نسخه نمایشی محلی</small></article></div>
+        <div class="admin-box"><div class="box-heading"><div><h3>آخرین درخواست‌ها</h3><p>جدیدترین پیام‌های ثبت‌شده از فرم سایت</p></div><button class="text-button" data-goto="leads">مشاهده همه ←</button></div><div id="recentLeads" class="table-wrap"></div></div>
+      </section>
+      <section class="admin-panel" id="panel-leads"><div class="admin-box"><div class="box-heading"><div><h3>درخواست‌های مشتریان</h3><p>پیام‌های دریافتی از فرم تماس</p></div><button class="btn btn-outline btn-small" id="exportLeads">خروجی CSV ↓</button></div><div id="allLeads" class="table-wrap"></div></div></section>
+      <section class="admin-panel" id="panel-content"><div class="admin-box"><div class="box-heading"><div><h3>ویرایش محتوای اصلی</h3><p>متن‌ها را تغییر دهید و ذخیره کنید تا در صفحه اصلی نمایش داده شوند.</p></div></div><form id="contentForm" class="content-editor">
+        <label>نام برند<input name="brand" data-content="brand"></label><label>عنوان اصلی سایت<input name="heroTitle" data-content="heroTitle"></label><label>متن معرفی<input name="heroText" data-content="heroText"></label><label>ایمیل تماس<input name="email" data-content="email"></label><label>شماره تماس<input name="phone" data-content="phone"></label><button class="btn btn-primary" type="submit">ذخیره تغییرات</button><span id="contentStatus" class="form-status"></span></form></div><div class="notice-box">نکته: این نسخه اطلاعات را در حافظه مرورگر (LocalStorage) ذخیره می‌کند. برای فروش و استفاده واقعی چندکاربره، اتصال به بک‌اند و دیتابیس امن ضروری است.</div></section>
+    </main>
+  </div>
+  <script src="admin.js"></script>
+</body></html>
